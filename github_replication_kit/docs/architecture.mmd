@@ -1,0 +1,45 @@
+graph TD
+  T1["F1: Gmail Trigger (1 min poll)<br/>From: &lt;YOUR_GMAIL_SENDER&gt;"] --> T0["Code: Start Timer (t_start_ms)"]
+  T0 --> EMPTY{"IF: Is Empty Email?"}
+
+  EMPTY -- "Standard email" --> CL1["F1: AI Classify Email<br/>(gpt-4.1-mini, simplify: false)"]
+  CL1 --> R1{"Router: INVOICE?"}
+  R1 -- "OTHER" --> EXIT_OTHER["Gmail Label + Mark Read<br/>(Exit: OTHER / OTHER_EMAIL)"]
+  R1 -- "INVOICE" --> GMSG["F1: Get Full Message + Parse MIME"]
+  GMSG --> HPDF{"IF: Has PDF?"}
+  HPDF -- "NO" --> EXIT_NOPDF["Label Unprocessed + Mark Read<br/>(Exit: NO_PDF)"]
+  HPDF -- "YES" --> DPDF["F2: Decode PDF -> Extract PDF Text<br/>-> Prepare Data"]
+
+  EMPTY -- "Empty Subject/Body" --> E_BRANCH["F1/F2: Get Message -> Decode & Extract PDF<br/>-> AI Classify PDF Attachment -> Forward"]
+
+  DPDF --> AI_EXT["F2: AI Extract Invoice Data<br/>(gpt-4.1-mini, 13 JSON fields)"]
+  E_BRANCH --> AI_EXT
+  AI_EXT --> PARSE_AI["F2: Code Parse AI Response"]
+
+  PARSE_AI --> INF_CHK["F3: Get Provider Info (Base Check)<br/>Sheets: infobase (info)"]
+  INF_CHK --> SW_PROV{"Switch: Provider in Base?"}
+  SW_PROV -- "NO" --> EXIT_UNK["F6: Rocket.Chat Alert (&lt;YOUR_ROCKETCHAT_CHANNEL&gt;)<br/>+ Label Unprocessed (Exit: UNKNOWN_PROVIDER)"]
+  SW_PROV -- "YES" --> RD_INV["F3: Read Invoices (Dup Check)<br/>+ Code: Smart Duplicate Evaluator"]
+
+  RD_INV --> SW_DUP{"Duplicate Check"}
+  SW_DUP -- "DUP_INVOICE / DUP_PERIOD" --> EXIT_DUP["F6: Rocket.Chat Alert + Label Unprocessed<br/>(Exit: DUPLICATE, No Overwrite)"]
+  SW_DUP -- "NEW" --> FX_BD["F5: HTTP CNB FX API (api.cnb.cz)<br/>+ Sheets: Read billing_reconciliation"]
+
+  FX_BD --> REC["F5: Code Sum & Reconcile Categories<br/>(Tier 1-3, Tolerance <= 2.0%)"]
+  REC --> SW_2PCT{"Switch: Delta <= 2.0%?"}
+  SW_2PCT -- "HITL (>2% or No DB)" --> EXIT_HITL["F5/F6: Rocket.Chat Discrepancy Alert<br/>+ Label Unprocessed (Exit: HITL)"]
+
+  SW_2PCT -- "STP (<= 2.0%)" --> PDF["F5: PDF creator<br/>(Native JS %PDF-1.4 Report)"]
+  PDF --> PIVOT["F4/F5: Create Audit Spreadsheet<br/>(2 Sheets: Transactions + Pivot)"]
+  PIVOT --> DRV["F1: Drive Month Folder (YYYY-MM)<br/>Upload Invoice + Recon PDF + Move Pivot"]
+  DRV --> RM["F6: Redmine Upload PDF + Create Subtask<br/>(&lt;YOUR_REDMINE_URL&gt;)"]
+  RM --> REG["F4: Map 14 Czech Cols -> Append to Invoices"]
+  REG --> RC_OK["F6: Rocket.Chat STP Confirm + Provider Label<br/>+ Mark Read (Exit: NONE / STP_APPROVED)"]
+
+  EXIT_OTHER --> TEL["Code: Collect Telemetry<br/>(F1-F6, T_n8n_exec_sec, Tokens, USD)"]
+  EXIT_NOPDF --> TEL
+  EXIT_UNK --> TEL
+  EXIT_DUP --> TEL
+  EXIT_HITL --> TEL
+  RC_OK --> TEL
+  TEL --> LOG["Sheets: Log Execution Telemetry<br/>(5_Execution_Logs, 24 Cols)"]

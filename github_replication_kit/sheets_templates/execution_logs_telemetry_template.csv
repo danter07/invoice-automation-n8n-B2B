@@ -1,0 +1,1 @@
+Timestamp,Execution_ID,Invoice_No,Supplier,Period,Currency,Invoice_Net_Amt,DB_Expected_Amt,Delta_Pct,Path_Type,Status,F1_n8n_sec,F2_n8n_sec,F3_n8n_sec,F4_n8n_sec,F5_n8n_sec,F6_n8n_sec,T_n8n_exec_sec,Prompt_Tokens,Completion_Tokens,Total_Tokens,Token_Cost_USD,PDF_Reconciliation_Report,Redmine_Link

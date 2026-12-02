@@ -1,0 +1,143 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+
+6 0 obj
+<< /Length 3764 >>
+stream
+0.160 0.160 0.150 rg
+0 0 595 842 re f
+0.960 0.840 0.360 rg
+0 0 80 842 re f
+q
+0 1 -1 0 48 420 cm
+0.160 0.160 0.150 rg
+BT /F2 12 Tf -130 0 Td (FINANCNI REKONCILIACE - ALFA n8n) Tj ET
+Q
+0.960 0.840 0.360 rg
+BT /F2 11 Tf 98 808 Td (SPOLECNOST ALFA s.r.o. - PROTOKOL REKONCILIACE) Tj ET
+0.850 0.850 0.850 rg
+BT /F1 8 Tf 98 793 Td (Faktura: INV-DEMO-202610-001 | Dodavatel: Nordic Cloud & Proxy GmbH) Tj ET
+0.960 0.840 0.360 rg
+470 788 105 20 re f
+0.160 0.160 0.150 rg
+BT /F2 8 Tf 482 795 Td (STP SCHVALENO) Tj ET
+0.200 0.200 0.190 rg
+0.320 0.320 0.300 RG
+98 725 477 54 re B
+0.960 0.840 0.360 rg
+BT /F2 6.5 Tf 106 767 Td (DODAVATEL A IDENTIFIKACE) Tj ET
+0.900 0.900 0.900 rg
+BT /F1 7.5 Tf 106 754 Td (ICO: DE998877661) Tj ET
+BT /F1 7.5 Tf 106 742 Td (Smlouva: CTR-DEMO-001) Tj ET
+BT /F1 7 Tf 106 730 Td (IBAN: DE8937040044053201...) Tj ET
+0.960 0.840 0.360 rg
+BT /F2 6.5 Tf 260 767 Td (DATOVE ROZHRANI DOKLADU) Tj ET
+0.900 0.900 0.900 rg
+BT /F1 7.5 Tf 260 754 Td (Vystaveno: 2026-10-02) Tj ET
+BT /F1 7.5 Tf 260 742 Td (DUZP \(Plneni\): 2026-09-30) Tj ET
+BT /F1 7.5 Tf 260 730 Td (Splatnost: 2026-10-16 | Obdobi: 2026-09) Tj ET
+0.960 0.840 0.360 rg
+BT /F2 6.5 Tf 435 767 Td (FINANCNI KONTROLA) Tj ET
+0.900 0.900 0.900 rg
+BT /F1 7.5 Tf 435 754 Td (Faktura: 14,650.00 EUR) Tj ET
+BT /F2 7.5 Tf 435 742 Td (DB Net: 14,520.00 EUR) Tj ET
+BT /F2 7.5 Tf 435 730 Td (Delta: 130.00 \(0.89%\)) Tj ET
+0.960 0.840 0.360 rg
+98 705 477 16 re f
+0.160 0.160 0.150 rg
+BT /F2 7.5 Tf 106 710 Td (Kategorie sluzeb dle DB) Tj ET
+BT /F2 7.5 Tf 310 710 Td (Jednotky) Tj ET
+BT /F2 7.5 Tf 410 710 Td (Gross) Tj ET
+BT /F2 7.5 Tf 495 710 Td (Net \(EUR\)) Tj ET
+0.250 0.250 0.230 RG
+98 689 m 575 689 l S
+0.900 0.900 0.880 rg
+BT /F1 7 Tf 106 691 Td (Cloud Compute & Proxy Nodes) Tj ET
+BT /F1 7 Tf 310 691 Td (50000 GB) Tj ET
+BT /F1 7 Tf 410 691 Td (8,500.00) Tj ET
+BT /F2 7 Tf 495 691 Td (8,350.00) Tj ET
+0.250 0.250 0.230 RG
+98 675 m 575 675 l S
+0.900 0.900 0.880 rg
+BT /F1 7 Tf 106 677 Td (Residential Exit Bandwidth) Tj ET
+BT /F1 7 Tf 310 677 Td (6300000 Requests) Tj ET
+BT /F1 7 Tf 410 677 Td (6,300.00) Tj ET
+BT /F2 7 Tf 495 677 Td (6,170.00) Tj ET
+0.960 0.840 0.360 rg
+98 657 477 16 re f
+0.160 0.160 0.150 rg
+BT /F2 7.5 Tf 106 662 Td (Uplatnene srazky a SLA korekce \(Deductions\)) Tj ET
+BT /F2 7.5 Tf 310 662 Td (Pocet) Tj ET
+BT /F2 7.5 Tf 365 662 Td (Audit Reference) Tj ET
+BT /F2 7.5 Tf 495 662 Td (Srazka \(EUR\)) Tj ET
+0.250 0.250 0.230 RG
+98 641 m 575 641 l S
+0.900 0.900 0.880 rg
+BT /F1 7 Tf 106 643 Td (SLA_PENALTY \(Latency SLA breach\)) Tj ET
+BT /F1 7 Tf 310 643 Td (1 pol.) Tj ET
+BT /F1 6.5 Tf 365 643 Td (AUD-DEMO-1001) Tj ET
+1.000 0.600 0.600 rg
+BT /F2 7 Tf 495 643 Td (-150.00) Tj ET
+0.250 0.250 0.230 RG
+98 627 m 575 627 l S
+0.900 0.900 0.880 rg
+BT /F1 7 Tf 106 629 Td (IVT_DEDUCTION \(Invalid traffic\)) Tj ET
+BT /F1 7 Tf 310 629 Td (1 pol.) Tj ET
+BT /F1 6.5 Tf 365 629 Td (AUD-DEMO-1002) Tj ET
+1.000 0.600 0.600 rg
+BT /F2 7 Tf 495 629 Td (-130.00) Tj ET
+0.220 0.220 0.210 rg
+0.350 0.350 0.330 RG
+98 611 477 18 re B
+0.900 0.900 0.900 rg
+BT /F2 7.5 Tf 106 617 Td (CELKEM: Gross 14,800.00  -  Deductions 280.00  =) Tj ET
+0.960 0.840 0.360 rg
+BT /F2 8.5 Tf 470 617 Td (NET 14,520.00 EUR) Tj ET
+0.200 0.200 0.190 rg
+0.960 0.840 0.360 RG
+98 563 477 42 re B
+0.700 0.700 0.680 rg
+BT /F2 6.5 Tf 108 591 Td (MENOVY PREPOCET \(CNB REST API\):) Tj ET
+BT /F1 7.2 Tf 108 577 Td (Kurz CNB \(2026-10-02\): 1 EUR = 24,35 CZK) Tj ET
+0.960 0.840 0.360 rg
+BT /F2 9.5 Tf 290 589 Td (HODNOTA V EUR \(Reporting\): 14,520.00 EUR) Tj ET
+0.900 0.900 0.880 rg
+BT /F1 7.5 Tf 290 575 Td (Statutarni ekvivalent: 353562,00 CZK \(par. 24 ZoU\)) Tj ET
+0.550 0.550 0.530 rg
+BT /F1 6.5 Tf 98 42 Td (Vygenerovano: 2026-11-22 10:00:00 | Spolecnost Alfa s.r.o. | Execution ID: n8n-auto | Archiv: Google Drive) Tj ET
+endstream
+endobj
+
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Root 1 0 R /Size 7 >>
+startxref
+4217
+%%EOF
